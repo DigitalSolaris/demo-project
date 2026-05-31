@@ -1,6 +1,6 @@
 # demo-project
 
-A simple Python utiltiy for calculating basic statistics on a list of numbers.
+A simple Python utility for calculating basic statistics on a list of numbers.
 
 ## Usage
 
@@ -12,10 +12,10 @@ print(mean(data))    # 3.0
 print(median(data))  # 3
 ```
 
-## Instalation
+## Installation
 
 No dependencies required. Just clone the repo and run.
 
-## Licence
+## License
 
 MIT
